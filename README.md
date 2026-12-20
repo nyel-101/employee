@@ -5,6 +5,7 @@ A project repository for employee.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `employee.py`
 - `furry/`
 - `fury/`
